@@ -11,6 +11,7 @@ cta-overview: "@ProductLink is an end-to-end report management solution to store
 cta-intro: "@ProductLink is an end-to-end report management solution to store, create, manage, and view reports in web and desktop applications. To try it out, sign up for a free 30-day trial."
 default-title-prefix: Telerik Report Server
 search-provider: nuclia
+code-snippets-basePath: ../reporting
 
 # git settings
 gitLastCommitDateEnabled: true
