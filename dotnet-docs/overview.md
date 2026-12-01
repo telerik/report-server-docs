@@ -37,5 +37,6 @@ The Web UI provides a dedicated view for each functionality of the server.
 
 - [Telerik Report Server Homepage](https://www.telerik.com/report-server)
 - [Telerik Report Server for .NET Windows Installation]({%slug dotnet-installation-on-windows%})
+- [Report Server for .NET HTTP Client and SDK Example]({%slug rs-net-http-client%})
 - [Connecting to Data with Telerik Report Server]({%slug connecting-to-data%})
 - [Telerik Report Server License Agreement](https://www.telerik.com/purchase/license-agreement/report-server)

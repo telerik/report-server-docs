@@ -43,9 +43,6 @@ To install RS.NET for the first time:
 1. Double-click the downloaded MSI file to start the installer.
 1. Read and accept the license agreement.
 1. Optionally, choose **Customize** to customize the installed options, then click **Next**.
-
-   > The RS.NET installer currently does not include SDK examples. Those will be added in future releases.
-
 1. Choose a user option and click **Next**. Creating a dedicated Windows user (`RSUserNET`) is recommended for security purposes. For more information about the available user options, see [ReportServerUser, LocalSystem Identity and Dedicated Users]({%slug installation%}#reportserveruser-localsystem-identity-and-dedicated-users).
 1. Click **Install** to proceed with the installation.
 
@@ -53,6 +50,7 @@ By default, the installation directory is `C:\Program Files (x86)\Progress\Teler
 
 - RS.NET is installed at `\Telerik.ReportServer.Web`.
 - RS.NET Service Agent is installed at `\Services`.
+- If you select the [Report Server for .NET SDK example]({%slug rs-net-http-client%}#finding-the-sdk-example) during the **Customize** step (it selected by default), the installer places it at `\Tools\ReportServerHttpClient.Demo`.
 
 The installer automatically creates IIS applications on port 81 (RS.NET) and port 82 (RS.NET Service Agent). If these ports are unavailable, it assigns the next available ones.
 

@@ -77,6 +77,8 @@ In the installation directory, you will find the `docker-compose.yml` file, whic
 
 The installer will also automatically create a single [Report Server Agent]({%slug dotnet-server-agents%}), the configuration for which can also be found in the `docker-compose.yml` file.
 
+The non-Windows installer archive includes the [Report Server for .NET SDK example]({%slug rs-net-http-client%}#finding-the-sdk-example) in the `ReportServerHttpClient.Demo` folder next to the installer executable.
+
 ## Upgrading
 
 > We changed the installation approach for the Report Server for .NET on Linux in version [2026 Q1 (12.0.26.211)](<https://www.telerik.com/support/whats-new/report-server/release-history/progress-telerik-report-server-2026-q1-(12-0-26-211)>). Here are the upgrade steps before and after the change.
